@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beli Asuransi Mobil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Insurance<span class="accent">Market</span></div>
+  </header>
+  <main class="container">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2>Beli Asuransi Mobil</h2>
+    <form id="purchaseCarForm" class="card">
+      <label>Merk Mobil
+        <input type="text" id="carBrand" required>
+      </label>
+      <label>Jenis Mobil
+        <input type="text" id="carType" required>
+      </label>
+      <label>Tahun Pembuatan
+        <input type="number" id="carYear" min="1990" max="2025" required>
+      </label>
+      <label>Harga Mobil (Rp)
+        <input type="number" id="carValue" min="10000000" required>
+      </label>
+      <label>Nomor Plat Mobil
+        <input type="text" id="carPlate" required>
+      </label>
+      <label>Nomor Mesin
+        <input type="text" id="carEngine" required>
+      </label>
+      <label>Nomor Rangka
+        <input type="text" id="carChassis" required>
+      </label>
+      <label>Nama Pemilik
+        <input type="text" id="carOwner" required>
+      </label>
+      <fieldset>
+        <legend>Upload Foto Kendaraan</legend>
+        <label>Depan <input type="file" id="photoFront" accept="image/*" required></label>
+        <label>Belakang <input type="file" id="photoBack" accept="image/*" required></label>
+        <label>Kiri <input type="file" id="photoLeft" accept="image/*" required></label>
+        <label>Kanan <input type="file" id="photoRight" accept="image/*" required></label>
+        <label>Dashboard <input type="file" id="photoDash" accept="image/*" required></label>
+        <label>Mesin <input type="file" id="photoEngine" accept="image/*" required></label>
+      </fieldset>
+
+      <div class="row">
+        <button type="button" id="carCalc" class="btn-secondary">Hitung Premi</button>
+        <div id="carResult" class="muted">Total premi: -</div>
+      </div>
+      <button type="submit" class="btn-primary">Lanjut ke Checkout</button>
+    </form>
+  </main>
+  <footer class="footer"></footer>
+</body>
+</html>

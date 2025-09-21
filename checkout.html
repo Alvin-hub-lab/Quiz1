@@ -1,0 +1,32 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Insurance<span class="accent">Market</span></div>
+  </header>
+  <main class="container">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2>Checkout</h2>
+    <div id="checkoutCard" class="card"></div>
+    <form id="checkoutForm" class="card">
+      <label>Metode Pembayaran
+        <select id="paymentMethod">
+          <option value="transfer">Transfer Bank</option>
+          <option value="ewallet">E-Wallet</option>
+        </select>
+      </label>
+      <button type="submit" class="btn-primary">Bayar & Simpan Riwayat</button>
+    </form>
+  </main>
+  <footer class="footer"></footer>
+</body>
+</html>

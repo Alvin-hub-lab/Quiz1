@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beli - Asuransi Jiwa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css"> 
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Insurance<span class="accent">Market</span></div>
+  </header>
+  <main class="container">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2>Beli Asuransi Jiwa</h2>
+
+    <form id="purchaseLifeForm" class="card">
+      <label>Produk
+        <select id="lifeProduct"></select>
+      </label>
+      <label>Nama Lengkap sesuai KTP
+        <input type="text" id="lifeFullName" required>
+      </label>
+      <label>Tanggal Lahir
+        <input type="date" id="lifeDob" required>
+      </label>
+      <label>Nilai Pertanggungan
+        <select id="lifeSum" required>
+          <option value="1000000000">Rp1.000.000.000</option>
+          <option value="2000000000">Rp2.000.000.000</option>
+          <option value="3500000000">Rp3.500.000.000</option>
+          <option value="5000000000">Rp5.000.000.000</option>
+          <option value="10000000000">Rp10.000.000.000</option>
+        </select>
+      </label>
+      <div class="row">
+        <button type="button" id="lifeCalc" class="btn-secondary">Hitung Premi</button>
+        <div id="lifeResult" class="muted">Total premi: -</div>
+      </div>
+      <button type="submit" class="btn-primary">Lanjut ke Checkout</button>
+    </form>
+  </main>
+  <footer class="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beli - Asuransi Kesehatan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Insurance<span class="accent">Market</span></div>
+  </header>
+  <main class="container">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2>Beli Asuransi Kesehatan</h2>
+    <form id="purchaseHealthForm" class="card">
+      <label>Nama lengkap sesuai KTP
+        <input type="text" id="healthFullName" required>
+      </label>
+
+      <label>Tanggal lahir
+        <input type="date" id="healthDob" required>
+      </label>
+
+      <label>Pekerjaan
+        <input type="text" id="healthJob" required>
+      </label>
+
+      <label>Apakah Anda merokok?
+        <select id="healthSmoke" required>
+          <option value="">-- Pilih --</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+      </label>
+
+      <label>Apakah Anda memiliki riwayat hipertensi?
+        <select id="healthHipertensi" required>
+          <option value="">-- Pilih --</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+      </label>
+
+      <label>Apakah Anda memiliki riwayat diabetes?
+        <select id="healthDiabetes" required>
+          <option value="">-- Pilih --</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+      </label>
+
+      <div class="row">
+        <button type="button" id="healthCalc" class="btn-secondary">Hitung Premi</button>
+        <div id="healthResult" class="muted">Total premi: -</div>
+      </div>
+      <p class="muted">Premi dasar P = Rp 2.000.000 / tahun. Faktor m dihitung dari usia pemegang polis.</p>
+      <button type="submit" class="btn-primary">Lanjut ke Checkout</button>
+    </form>
+  </main>
+  <footer class="footer"></footer>
+</body>
+</html>

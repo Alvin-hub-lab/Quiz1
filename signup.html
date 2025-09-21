@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daftar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Insurance<span class="accent">Market</span></div>
+  </header>
+  <main class="container auth">
+    <h2>Buat akun baru</h2>
+    <form id="signupForm" class="card">
+      <label>Nama lengkap
+        <input type="text" id="signupName" required placeholder="Nama kamu">
+      </label>
+      <label>Email
+        <input type="email" id="signupEmail" required placeholder="email@contoh.com">
+      </label>
+      <label>Nomor HP
+        <input type="text" id="signupPhone" required placeholder="08xxxxxxxxxx">
+      </label>
+      <label>Password
+        <input type="password" id="signupPassword" required placeholder="Minimal 8 karakter">
+      </label>
+      <label>Konfirmasi Password
+        <input type="password" id="signupConfirm" required placeholder="Ketik ulang password">
+      </label>
+      <button type="submit" class="btn-primary">Daftar</button>
+      <p class="muted">Sudah punya akun? <a href="login.html">Login</a></p>
+    </form>
+  </main>
+  <footer class="footer"></footer>
+</body>
+</html>
